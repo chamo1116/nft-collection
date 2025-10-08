@@ -1,0 +1,11 @@
+{
+  "name": "Landscapes 1",
+  "description": "Landscapes NFT collection - Joan",
+  "image": "ipfs://bafybeiflhn6kizjocc32tzh646ufsewyhnwqtljobl4eafpcnmggat75ou",
+  "attributes": [
+      {
+          "trait_type": "Rarity",
+          "value": "1"
+      }
+  ]
+}
